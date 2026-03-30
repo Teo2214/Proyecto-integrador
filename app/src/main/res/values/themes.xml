@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    themes.xml
+    Tema base requerido por el sistema Android para la splash screen
+    y transiciones antes de que Compose tome el control.
+    El tema real de la app lo gestiona MiGestorDiarioTheme en Compose.
+-->
+<resources>
+    <style name="Theme.MiGestorDiario" parent="android:Theme.Material.Light.NoActionBar">
+        <!-- Fondo de la splash screen mientras carga Compose -->
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+</resources>
